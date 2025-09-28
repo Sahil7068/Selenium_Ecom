@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="All Test Suite">
+    <test name="StandAlonepractise">
+        <classes>
+            <class name="Ecom.Test.standAlonepractisePOM" />
+
+        </classes>
+    </test>
+
+    <test name="ErrorValidationTest">
+        <classes>
+            <class name="Ecom.Test.ErrorValidationTest" />
+
+        </classes>
+    </test>
+</suite>
